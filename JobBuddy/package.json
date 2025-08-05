@@ -1,0 +1,107 @@
+{
+  "name": "jobbuddy",
+  "version": "1.0.0",
+  "description": "AI-Powered Career Guidance Platform for University Graduates",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080 -o",
+    "dev": "live-server --port=8080 --open=/index.html",
+    "build": "npm run minify-css && npm run minify-js",
+    "minify-css": "cleancss -o dist/css/style.min.css css/style.css",
+    "minify-js": "uglifyjs js/script.js js/config.js -o dist/js/script.min.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "eslint js/*.js",
+    "format": "prettier --write *.html css/*.css js/*.js",
+    "validate": "html-validate *.html",
+    "optimize": "npm run build && npm run validate"
+  },
+  "keywords": [
+    "career",
+    "guidance",
+    "ai",
+    "university",
+    "graduates",
+    "job",
+    "search",
+    "chatbot",
+    "career-counseling",
+    "professional-development"
+  ],
+  "author": {
+    "name": "JobBuddy Team",
+    "email": "support@jobbuddy.com",
+    "url": "https://jobbuddy.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/jobbuddy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/jobbuddy/issues"
+  },
+  "homepage": "https://jobbuddy.com",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "devDependencies": {
+    "clean-css-cli": "^5.6.2",
+    "eslint": "^8.50.0",
+    "html-validate": "^8.5.0",
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2",
+    "prettier": "^3.0.3",
+    "uglify-js": "^3.17.4"
+  },
+  "optionalDependencies": {
+    "openai": "^4.0.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead",
+    "not ie 11"
+  ],
+  "categories": [
+    "education",
+    "career",
+    "ai",
+    "web-application"
+  ],
+  "tags": [
+    "career-guidance",
+    "ai-chatbot",
+    "university-graduates",
+    "job-search",
+    "professional-development",
+    "resume-building",
+    "interview-preparation"
+  ],
+  "features": [
+    "AI-powered career chatbot",
+    "Interactive career exploration",
+    "Comprehensive resource library",
+    "Responsive web design",
+    "Career roadmap guidance",
+    "Job platform directory"
+  ],
+  "target-audience": [
+    "University students",
+    "Recent graduates",
+    "Career counselors",
+    "HR professionals",
+    "Career changers"
+  ],
+  "future-enhancements": [
+    "OpenAI API integration",
+    "User authentication system",
+    "Resume upload and analysis",
+    "Job application tracking",
+    "Mentorship matching",
+    "Real-time job market data"
+  ]
+}

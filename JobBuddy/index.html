@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBuddy - AI-Powered Career Guidance</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <i class="fas fa-briefcase"></i>
+                <span>JobBuddy</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#careers">Careers</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Your AI-Powered Career <span class="highlight">Guidance</span> Platform</h1>
+                <p>Discover perfect career paths, get personalized advice, and accelerate your professional journey with our intelligent career assistant.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-secondary" onclick="scrollToSection('careers')">
+                        <i class="fas fa-compass"></i>
+                        Explore Careers
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>University Graduate?</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>Find Your Path</span>
+                </div>
+                <div class="floating-card">
+                    <i class="fas fa-rocket"></i>
+                    <span>Launch Career</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Categories Section -->
+    <section id="careers" class="job-categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Career Categories</h2>
+                <p>Discover opportunities across various industries and find your perfect match</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="software">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Software Development</h3>
+                    <p>Full-stack, Mobile, AI/ML, DevOps, and more</p>
+                    <ul class="category-roles">
+                        <li>Frontend Developer</li>
+                        <li>Backend Developer</li>
+                        <li>Mobile App Developer</li>
+                        <li>AI/ML Engineer</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="askChatbot('What jobs can I get in software development?')">
+                        Ask AI Assistant
+                    </button>
+                </div>
+
+                <div class="category-card" data-category="marketing">
+                    <div class="category-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3>Marketing & Sales</h3>
+                    <p>Digital marketing, Content, Sales, and Business Development</p>
+                    <ul class="category-roles">
+                        <li>Digital Marketer</li>
+                        <li>Content Creator</li>
+                        <li>Sales Executive</li>
+                        <li>Business Analyst</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="askChatbot('How can I start a career in marketing?')">
+                        Ask AI Assistant
+                    </button>
+                </div>
+
+                <div class="category-card" data-category="design">
+                    <div class="category-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Design & Creative</h3>
+                    <p>UI/UX, Graphic Design, Product Design, and Creative Direction</p>
+                    <ul class="category-roles">
+                        <li>UI/UX Designer</li>
+                        <li>Graphic Designer</li>
+                        <li>Product Designer</li>
+                        <li>Creative Director</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="askChatbot('What skills do I need for UI/UX design?')">
+                        Ask AI Assistant
+                    </button>
+                </div>
+
+                <div class="category-card" data-category="data">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Data & Analytics</h3>
+                    <p>Data Science, Business Intelligence, and Analytics</p>
+                    <ul class="category-roles">
+                        <li>Data Scientist</li>
+                        <li>Data Analyst</li>
+                        <li>Business Intelligence</li>
+                        <li>Research Analyst</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="askChatbot('How to become a data scientist?')">
+                        Ask AI Assistant
+                    </button>
+                </div>
+
+                <div class="category-card" data-category="finance">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Finance & Consulting</h3>
+                    <p>Financial Analysis, Investment Banking, and Management Consulting</p>
+                    <ul class="category-roles">
+                        <li>Financial Analyst</li>
+                        <li>Investment Banker</li>
+                        <li>Management Consultant</li>
+                        <li>Risk Analyst</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="askChatbot('What are entry-level finance jobs?')">
+                        Ask AI Assistant
+                    </button>
+                </div>
+
+                <div class="category-card" data-category="healthcare">
+                    <div class="category-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healthcare & Life Sciences</h3>
+                    <p>Medical, Pharmaceutical, Biotech, and Health Tech</p>
+                    <ul class="category-roles">
+                        <li>Healthcare Analyst</li>
+                        <li>Biomedical Engineer</li>
+                        <li>Pharmaceutical Sales</li>
+                        <li>Health Tech Specialist</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="askChatbot('Career opportunities in healthcare?')">
+                        Ask AI Assistant
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <div class="section-header">
+                <h2>Career Preparation Resources</h2>
+                <p>Everything you need to land your dream job</p>
+            </div>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Resume Builder</h3>
+                    <p>Create professional resumes with industry-specific templates and AI-powered suggestions.</p>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Resume Templates</a>
+                        <a href="#" class="resource-link">Resume Tips</a>
+                        <a href="#" class="resource-link">ATS Optimization</a>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Interview Preparation</h3>
+                    <p>Master common interview questions and learn industry-specific interview strategies.</p>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Common Questions</a>
+                        <a href="#" class="resource-link">Technical Interviews</a>
+                        <a href="#" class="resource-link">Behavioral Questions</a>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Skill Development</h3>
+                    <p>Access curated learning resources for in-demand skills and technologies.</p>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">Online Courses</a>
+                        <a href="#" class="resource-link">Certifications</a>
+                        <a href="#" class="resource-link">Free Resources</a>
+                    </div>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Networking Guide</h3>
+                    <p>Build professional connections and expand your career network effectively.</p>
+                    <div class="resource-links">
+                        <a href="#" class="resource-link">LinkedIn Tips</a>
+                        <a href="#" class="resource-link">Industry Events</a>
+                        <a href="#" class="resource-link">Professional Groups</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Roadmap Section -->
+    <section id="roadmap" class="roadmap">
+        <div class="container">
+            <div class="section-header">
+                <h2>Your Career Roadmap</h2>
+                <p>Follow proven pathways to success in your chosen field</p>
+            </div>
+            <div class="roadmap-container">
+                <div class="roadmap-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h3>Self Assessment</h3>
+                            <p>Identify your strengths, interests, and career goals through our AI-powered assessment.</p>
+                            <button class="btn btn-small" onclick="askChatbot('Help me assess my career interests and strengths')">
+                                Start Assessment
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h3>Skill Building</h3>
+                            <p>Develop relevant skills through targeted learning and practical projects.</p>
+                            <button class="btn btn-small" onclick="askChatbot('What skills should I learn for my target career?')">
+                                Get Skill Plan
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h3>Portfolio Development</h3>
+                            <p>Build a strong portfolio showcasing your projects and achievements.</p>
+                            <button class="btn btn-small" onclick="askChatbot('How to build an impressive portfolio?')">
+                                Portfolio Tips
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h3>Job Search Strategy</h3>
+                            <p>Learn effective job search techniques and application strategies.</p>
+                            <button class="btn btn-small" onclick="askChatbot('What are the best job search strategies?')">
+                                Search Tips
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-marker">5</div>
+                        <div class="timeline-content">
+                            <h3>Career Launch</h3>
+                            <p>Successfully transition into your new role and plan for growth.</p>
+                            <button class="btn btn-small" onclick="askChatbot('How to succeed in my first job?')">
+                                Success Tips
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Job Platforms Section -->
+    <section class="job-platforms">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Job Platforms</h2>
+                <p>Discover opportunities on leading job boards and platforms</p>
+            </div>
+            <div class="platforms-grid">
+                <div class="platform-card">
+                    <h4>LinkedIn</h4>
+                    <p>Professional networking and job opportunities</p>
+                    <span class="platform-type">Professional Network</span>
+                </div>
+                <div class="platform-card">
+                    <h4>Indeed</h4>
+                    <p>World's largest job search engine</p>
+                    <span class="platform-type">Job Board</span>
+                </div>
+                <div class="platform-card">
+                    <h4>Glassdoor</h4>
+                    <p>Company reviews and salary insights</p>
+                    <span class="platform-type">Company Research</span>
+                </div>
+                <div class="platform-card">
+                    <h4>AngelList</h4>
+                    <p>Startup jobs and equity opportunities</p>
+                    <span class="platform-type">Startup Focus</span>
+                </div>
+                <div class="platform-card">
+                    <h4>RemoteOK</h4>
+                    <p>Remote work opportunities worldwide</p>
+                    <span class="platform-type">Remote Work</span>
+                </div>
+                <div class="platform-card">
+                    <h4>Stack Overflow</h4>
+                    <p>Developer jobs and tech careers</p>
+                    <span class="platform-type">Tech Focus</span>
+                </div>
+            </div>
+            <div class="platforms-cta">
+                <button class="btn btn-primary" onclick="askChatbot('Suggest me some remote job platforms for my field')">
+                    <i class="fas fa-robot"></i>
+                    Get Personalized Platform Suggestions
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-briefcase"></i>
+                        <span>JobBuddy</span>
+                    </div>
+                    <p>Empowering university graduates with AI-powered career guidance and personalized job recommendations.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#careers">Career Categories</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#roadmap">Career Roadmap</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Resume Templates</a></li>
+                        <li><a href="#">Interview Guide</a></li>
+                        <li><a href="#">Skill Assessment</a></li>
+                        <li><a href="#">Career Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> support@jobbuddy.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Career Center, University District</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 JobBuddy. All rights reserved. Built for university graduates worldwide.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot Widget -->
+    <div id="chatbot-widget" class="chatbot-widget">
+        <div class="chatbot-header">
+            <div class="chatbot-title">
+                <i class="fas fa-robot"></i>
+                <span>AI Career Assistant</span>
+            </div>
+            <button class="chatbot-close" onclick="closeChatbot()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chatbot-messages" id="chatbot-messages">
+            <div class="message bot-message">
+                <div class="message-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="message-content">
+                    <p>Hi! I'm your AI Career Assistant. I can help you with:</p>
+                    <ul>
+                        <li>Career path recommendations</li>
+                        <li>Skill development advice</li>
+                        <li>Job search strategies</li>
+                        <li>Interview preparation</li>
+                        <li>Industry insights</li>
+                    </ul>
+                    <p>What would you like to know about your career?</p>
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <div class="quick-questions">
+                <button class="quick-btn" onclick="askChatbot('What jobs can I get with a BSc in CSE?')">
+                    CSE Career Options
+                </button>
+                <button class="quick-btn" onclick="askChatbot('How to prepare for a software engineering role?')">
+                    Software Prep
+                </button>
+                <button class="quick-btn" onclick="askChatbot('Suggest me some remote job platforms')">
+                    Remote Platforms
+                </button>
+            </div>
+            <div class="input-container">
+                <input type="text" id="chatbot-input" placeholder="Ask me anything about your career..." maxlength="500">
+                <button onclick="sendMessage()" id="send-button">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot Toggle Button -->
+    <button class="chatbot-toggle" onclick="toggleChatbot()" id="chatbot-toggle">
+        <i class="fas fa-robot"></i>
+        <span class="tooltip">Ask AI Career Assistant</span>
+    </button>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="loading-spinner"></div>
+        <p>AI is thinking...</p>
+    </div>
+
+    <script src="js/config.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/demo.js"></script>
+</body>
+</html>
